@@ -15,7 +15,7 @@
       # Bumped by hand when a release tag is cut; see CLAUDE.md. Flakes cannot
       # see git tags at all (`self` exposes rev, never describe), so the number
       # has to be written down somewhere, and this is the only place it is.
-      release = "1.0.14";
+      release = "1.0.15";
 
       # Appended so two builds from different commits never claim the same
       # version. `nix store diff-closures` compares name and version, so with a
